@@ -1,0 +1,6 @@
+data_storage
+venv
+__pycache__
+qdrant_storage
+test.ipynb
+*.pth
